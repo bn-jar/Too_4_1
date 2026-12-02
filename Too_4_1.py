@@ -118,17 +118,12 @@ while (True):
 
         def let_at_idx(suvaline: str, taht: str, arr: list[str]):
             for i in range(len(suvaline)):
-                # olemas_idx = None
-                # try:
-                #    olemas_idx = arr.index(taht)
-                # except:
-                #    continue
-                idx = suvaline.find(taht, i) # None if not olemas_idx.is_integer() else olemas_idx)
+                idx = suvaline.find(taht, i)
                 if (idx != -1):
                     arr[idx] = taht
 
 
-        sonad = ["aaad", "beed", "seed"]#["python", "snake", "code", "word", "wage", "soy"]
+        sonad = ["python", "snake", "code", "word", "wage", "soy"]
         suvaline = random.choice(sonad)
         arvatud = False
         print(f"Pead ära arvama sõna mille pikkus on {len(suvaline)} tähte.")
